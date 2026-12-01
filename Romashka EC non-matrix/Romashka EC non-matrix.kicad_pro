@@ -633,24 +633,8 @@
       "Root"
     ],
     [
-      "79240b4c-c0cf-4511-a9e2-ffd5d75a0c89",
-      "Slave 0"
-    ],
-    [
       "fff22eac-2f19-4281-9186-78b774f0542f",
       "Matrix"
-    ],
-    [
-      "5af199c2-3ab6-4c77-9583-cb95db33efc1",
-      "Slave 2"
-    ],
-    [
-      "c49d7432-cab4-49a4-bf54-df79e46bfbb8",
-      "Slave 3"
-    ],
-    [
-      "0b221b25-bd06-45d6-8730-c1c614c1d18c",
-      "Slave 1"
     ]
   ],
   "text_variables": {}
