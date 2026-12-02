@@ -1,0 +1,6559 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "6f83041d-12e1-4867-9ae2-3bbab8fa065b")
+	(paper "A4")
+	(lib_symbols
+		(symbol "FriedSoul_symbols:EC_SW"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "SW?"
+				(at 0 7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "EC_SW"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "EC_SW_0_1"
+				(rectangle
+					(start -4.318 1.27)
+					(end 4.318 1.524)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 1.524) (xy -0.762 2.286) (xy 0.762 2.286) (xy 1.016 1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 5.08 -1.27)
+					(mid 0 -3.052)
+					(end -5.08 -1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive inverted
+					(at -7.62 0 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive inverted
+					(at 7.62 0 180)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "EC_SW_1_1"
+				(pin input line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "SG"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 208.28 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0079703e-38fc-4908-8443-3f8700886537")
+	)
+	(junction
+		(at 143.51 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0437c651-1b89-424a-90f7-544668b60bb8")
+	)
+	(junction
+		(at 236.22 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0494a42e-d38d-4d5e-a211-8a7842e9cde2")
+	)
+	(junction
+		(at 118.11 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0cfb399d-8000-4161-9cc0-37354b223242")
+	)
+	(junction
+		(at 128.27 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "133f8264-0771-4232-8691-11f8bb29af1f")
+	)
+	(junction
+		(at 143.51 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "135bfd46-86fe-4b49-bae0-f283e92ea4f7")
+	)
+	(junction
+		(at 215.9 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "14bd67bc-50bc-496b-ace8-78bea8089a20")
+	)
+	(junction
+		(at 233.68 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "14e0d8b5-ae2f-4335-b468-1104296ff704")
+	)
+	(junction
+		(at 218.44 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "197c588c-abdf-41a2-bd19-6f6f3b4edb04")
+	)
+	(junction
+		(at 72.39 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "19df7b94-9bfb-4a36-9f1c-db09d8887bb6")
+	)
+	(junction
+		(at 72.39 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1ae0e69b-7343-4081-8bb6-417772d8f4b6")
+	)
+	(junction
+		(at 64.77 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1bef87f1-f53d-4c44-9d0b-bd10b8a8d813")
+	)
+	(junction
+		(at 110.49 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1d8f813b-5063-4ead-830f-87986b490b64")
+	)
+	(junction
+		(at 226.06 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1e2ba0ef-f96d-49d9-9be5-0c97d3035df1")
+	)
+	(junction
+		(at 153.67 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1f349838-21cf-43be-aa4f-7dcfc35b088e")
+	)
+	(junction
+		(at 135.89 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1f6357eb-19ba-42da-a0ce-c27773196c7f")
+	)
+	(junction
+		(at 46.99 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "225bdbf8-8fcf-457f-aaca-e89431aa3111")
+	)
+	(junction
+		(at 182.88 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "252a5519-0202-400f-a2ce-5809e019a3f2")
+	)
+	(junction
+		(at 135.89 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "27212c26-b57b-46a2-a72c-8fb57c26cc18")
+	)
+	(junction
+		(at 57.15 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2a36ccc8-85b7-4287-965a-963c3a552272")
+	)
+	(junction
+		(at 200.66 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2b2bfe2c-1be3-40eb-945e-a4d7205abd62")
+	)
+	(junction
+		(at 21.59 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3385e95c-924a-499a-b924-124c657d6004")
+	)
+	(junction
+		(at 128.27 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "34137954-f5b1-453a-a7c8-b9e3ba993674")
+	)
+	(junction
+		(at 115.57 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "39d95cbc-9972-4367-9d1c-7be63ba30a75")
+	)
+	(junction
+		(at 74.93 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3d3e5355-e56c-4235-8c88-e96fda00b540")
+	)
+	(junction
+		(at 107.95 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3d81d251-369b-4933-b810-136e6b2a0fdb")
+	)
+	(junction
+		(at 54.61 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "40cc16f7-7219-4439-ae77-21746f5b8c06")
+	)
+	(junction
+		(at 215.9 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4756ea71-c312-4dfc-9560-17e36aa8ed20")
+	)
+	(junction
+		(at 233.68 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "495b1c96-c9dd-4a92-bc8b-b387cc0374a5")
+	)
+	(junction
+		(at 190.5 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4fbad69e-8ab7-4e67-ac47-885f640cdf64")
+	)
+	(junction
+		(at 82.55 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5377b15b-4343-4d96-8ab1-a3af5a493193")
+	)
+	(junction
+		(at 215.9 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "582b618a-55fe-450d-bc62-d31e08ec62ad")
+	)
+	(junction
+		(at 82.55 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5a7d81f1-4cce-4cc2-ab1a-38eb6550351d")
+	)
+	(junction
+		(at 208.28 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6383e9c5-66a9-4f20-82a7-c276344d2eee")
+	)
+	(junction
+		(at 46.99 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "67e33672-7dd7-429e-8d19-8f84ee65030c")
+	)
+	(junction
+		(at 208.28 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "69263fac-ea59-4417-ac37-8b7d70f97111")
+	)
+	(junction
+		(at 190.5 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6ef84adb-30a4-49be-b221-2fa7f7a664ea")
+	)
+	(junction
+		(at 182.88 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "71593f90-ec81-4c7e-bce7-c7b35484f501")
+	)
+	(junction
+		(at 39.37 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "743137ec-96ff-494c-87f4-034a6d7dc0f4")
+	)
+	(junction
+		(at 190.5 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "758ff86d-53ff-4812-b386-03dd646d65ad")
+	)
+	(junction
+		(at 82.55 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "77a81275-d3f1-45b0-9a6d-b759928be9f9")
+	)
+	(junction
+		(at 215.9 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "78ad2304-6c53-4e62-a522-a5c74539f1fe")
+	)
+	(junction
+		(at 182.88 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7be128b3-8c9b-4fce-8e16-6a5a403cac86")
+	)
+	(junction
+		(at 118.11 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7c92cc78-0300-449c-8941-a41627ad8851")
+	)
+	(junction
+		(at 236.22 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7f825d82-807e-4aa9-a448-c0f6285026ab")
+	)
+	(junction
+		(at 226.06 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "820f2167-6046-491b-b41c-79f19208884e")
+	)
+	(junction
+		(at 208.28 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "828a1a0c-e655-409a-8a28-dbdae0592995")
+	)
+	(junction
+		(at 153.67 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8bd74ed6-587d-4c3d-bf1d-85311a594e13")
+	)
+	(junction
+		(at 54.61 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8c39d3ad-35de-4dc0-8d9d-5fdc02461256")
+	)
+	(junction
+		(at 72.39 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8f0018d4-7ac1-4203-a3e9-620e10182874")
+	)
+	(junction
+		(at 146.05 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8fa964bf-0bb9-4166-8461-39bef8c4355a")
+	)
+	(junction
+		(at 74.93 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9235b57e-cc8f-4b8b-a039-b3664ef63d08")
+	)
+	(junction
+		(at 153.67 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "94e2153f-48dd-4dcb-92d1-0d02f0f8f244")
+	)
+	(junction
+		(at 218.44 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "96ff4f40-cd5c-4788-ad55-126dc30776c3")
+	)
+	(junction
+		(at 110.49 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "976e1b45-bdfb-451a-bc8c-7eab67df7a29")
+	)
+	(junction
+		(at 190.5 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "988a74e1-5c6a-4f05-b400-4d908e109ed5")
+	)
+	(junction
+		(at 21.59 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9ecc9cfd-043a-4ff9-af4a-255b9e18e7fe")
+	)
+	(junction
+		(at 118.11 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9fde92b7-674d-40ac-a1f8-6191df1848a0")
+	)
+	(junction
+		(at 146.05 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a426cd46-7376-47f8-9e1c-8d3122f85381")
+	)
+	(junction
+		(at 233.68 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a55a5119-1186-4dc9-9828-564e6710c0ca")
+	)
+	(junction
+		(at 54.61 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a5cc3d58-7f50-4793-8cfc-adb2e2f219fb")
+	)
+	(junction
+		(at 64.77 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a7b90290-1105-47c2-bd2d-fd7d19436067")
+	)
+	(junction
+		(at 46.99 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "abbfb04a-1c52-49ed-9e35-73dd5fa2a3c4")
+	)
+	(junction
+		(at 143.51 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae1f7a0e-dd8a-415e-9eec-7112d3acfff4")
+	)
+	(junction
+		(at 236.22 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b1509823-c036-4364-92f8-9a324cf32ac2")
+	)
+	(junction
+		(at 74.93 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b3450a46-a7d0-49ec-a811-57797ca43cd0")
+	)
+	(junction
+		(at 54.61 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "be6083c5-931f-48c6-b6fb-1073e6608f6e")
+	)
+	(junction
+		(at 135.89 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c0512165-577d-40f3-81e3-fb49e500eb28")
+	)
+	(junction
+		(at 39.37 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c2fd1a6f-6584-4f72-a964-9c4d71cb8dd3")
+	)
+	(junction
+		(at 226.06 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c335d2bb-b57e-450a-9af0-db0d8a71ad1a")
+	)
+	(junction
+		(at 46.99 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c696e374-bf63-4a8c-a732-317f8ef07180")
+	)
+	(junction
+		(at 200.66 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c7d27a6e-5b2c-4797-92d3-1459c2de27f2")
+	)
+	(junction
+		(at 146.05 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ccb2ccd9-309a-4306-9fa1-6fbc3f0bc532")
+	)
+	(junction
+		(at 233.68 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d4761080-fd98-4df2-8ae2-89f390792304")
+	)
+	(junction
+		(at 72.39 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dc344fc0-4e37-467d-8732-8a77dc521414")
+	)
+	(junction
+		(at 21.59 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "de09c348-c282-4642-87ee-04596082d059")
+	)
+	(junction
+		(at 200.66 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "de7f3cd7-ec29-4983-9f60-f11ca08dc7d3")
+	)
+	(junction
+		(at 64.77 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e7693d9e-dbb2-48db-8823-06367bf50812")
+	)
+	(junction
+		(at 82.55 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e7d772f9-5608-4c21-bc09-46d4c2e6febf")
+	)
+	(junction
+		(at 153.67 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e8412f08-e8b8-4b0e-b9e0-70b5f4f68e29")
+	)
+	(junction
+		(at 39.37 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ebcf76f4-8ac8-4477-b623-68ae04d52bb4")
+	)
+	(junction
+		(at 226.06 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ee8a01dc-729e-42f0-beb2-09aa55ecd349")
+	)
+	(junction
+		(at 57.15 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f4683d29-b516-4dd2-8ca5-f0068fa04861")
+	)
+	(junction
+		(at 57.15 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f5e8848b-c4aa-4d04-994a-5c08272d5f82")
+	)
+	(junction
+		(at 218.44 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f943fcdd-d6b5-480c-ac33-97461d4a2a8c")
+	)
+	(junction
+		(at 64.77 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fa53a9f2-7f6b-4988-9dee-bedb8f1bd9c2")
+	)
+	(wire
+		(pts
+			(xy 57.15 40.64) (xy 57.15 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0237c85f-3db9-442c-aed1-156271bc503c")
+	)
+	(wire
+		(pts
+			(xy 215.9 46.99) (xy 233.68 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "025d323c-e140-4a35-92fe-26804d79a1ca")
+	)
+	(wire
+		(pts
+			(xy 36.83 71.12) (xy 36.83 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0402d909-643b-4eb4-8ec9-0ca2119c81da")
+	)
+	(wire
+		(pts
+			(xy 36.83 46.99) (xy 54.61 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "046dc9b7-3510-4959-90e5-7108c828070a")
+	)
+	(wire
+		(pts
+			(xy 125.73 25.4) (xy 125.73 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "079acf1b-a6bc-4721-9e45-74df7ef46783")
+	)
+	(wire
+		(pts
+			(xy 233.68 25.4) (xy 233.68 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0827e419-965d-4b83-bcfc-aea51d6f8d5b")
+	)
+	(wire
+		(pts
+			(xy 190.5 60.96) (xy 208.28 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "082cdd30-3e84-4bc6-966a-5c761a595445")
+	)
+	(wire
+		(pts
+			(xy 72.39 77.47) (xy 90.17 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "083496eb-cd64-4ac9-93cc-bb672ba69813")
+	)
+	(wire
+		(pts
+			(xy 182.88 40.64) (xy 182.88 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a063b3e-9789-46e9-95a8-e9e1d926e6b4")
+	)
+	(wire
+		(pts
+			(xy 190.5 76.2) (xy 208.28 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b2fd122-e745-4acb-8b08-8af5f9e1a182")
+	)
+	(wire
+		(pts
+			(xy 74.93 55.88) (xy 74.93 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0dc5479c-8394-4e78-9eb0-af21f0a4d88b")
+	)
+	(wire
+		(pts
+			(xy 143.51 31.75) (xy 161.29 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "135c7273-6497-4ea7-9fbc-15ce75a5db26")
+	)
+	(wire
+		(pts
+			(xy 200.66 71.12) (xy 200.66 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "143e1665-c085-4fea-8e7d-8fdc02b5c0d4")
+	)
+	(wire
+		(pts
+			(xy 198.12 71.12) (xy 198.12 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14661372-152b-481e-bcab-dcfaa147379b")
+	)
+	(wire
+		(pts
+			(xy 72.39 62.23) (xy 90.17 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1636e6b2-5f53-4ad6-8e80-58d11d2b7781")
+	)
+	(wire
+		(pts
+			(xy 118.11 30.48) (xy 135.89 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1978ef31-628d-4599-9040-3c6399a303d4")
+	)
+	(wire
+		(pts
+			(xy 39.37 25.4) (xy 39.37 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a176441-e675-4c5f-8e90-0be5abec2591")
+	)
+	(wire
+		(pts
+			(xy 125.73 31.75) (xy 143.51 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a84fbd2-8dc9-4bf2-bb00-86e0f3b5d9b0")
+	)
+	(wire
+		(pts
+			(xy 36.83 31.75) (xy 54.61 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a8ba537-c826-400d-9be8-d697f3eac871")
+	)
+	(wire
+		(pts
+			(xy 226.06 76.2) (xy 243.84 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c297fa7-d934-4294-afd2-67819a5e2a9c")
+	)
+	(wire
+		(pts
+			(xy 153.67 30.48) (xy 190.5 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d2add8d-8233-4592-b3e7-283bfbdef31e")
+	)
+	(wire
+		(pts
+			(xy 233.68 62.23) (xy 251.46 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1df4c575-a272-4289-a66f-cacfebe76bd2")
+	)
+	(wire
+		(pts
+			(xy 215.9 40.64) (xy 215.9 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e6480dc-37e4-4835-a807-95ab9af2cdd8")
+	)
+	(wire
+		(pts
+			(xy 143.51 62.23) (xy 161.29 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20661055-b929-4d67-acc6-5d8cc005b3c7")
+	)
+	(wire
+		(pts
+			(xy 57.15 55.88) (xy 57.15 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2105bc64-ac24-4c52-b516-837737221c5d")
+	)
+	(wire
+		(pts
+			(xy 46.99 76.2) (xy 64.77 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22c2c61e-c3c7-4e92-b9f6-95368a93fb18")
+	)
+	(wire
+		(pts
+			(xy 208.28 30.48) (xy 226.06 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22f25547-3ef3-46ab-8dbb-cf69b9c7876b")
+	)
+	(wire
+		(pts
+			(xy 54.61 116.84) (xy 54.61 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2318ce9f-5db9-4cd6-ac92-aceda0fde73b")
+	)
+	(wire
+		(pts
+			(xy 208.28 60.96) (xy 226.06 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "263428e6-9758-4dea-87a5-6c2c6753e208")
+	)
+	(wire
+		(pts
+			(xy 212.09 115.57) (xy 229.87 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "282aba35-c417-42de-85ff-21a8c698cee0")
+	)
+	(wire
+		(pts
+			(xy 72.39 25.4) (xy 72.39 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2878d20d-ddf3-4cf8-88a3-1c8b58344dac")
+	)
+	(wire
+		(pts
+			(xy 198.12 77.47) (xy 215.9 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29ef5073-1ed3-47b8-a040-988fa32f0576")
+	)
+	(wire
+		(pts
+			(xy 82.55 76.2) (xy 153.67 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e9e169d-ce42-4305-a6cd-f938c0320fc1")
+	)
+	(wire
+		(pts
+			(xy 21.59 40.64) (xy 21.59 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fd7ccf2-bca4-4933-aaf8-d61b4e410968")
+	)
+	(wire
+		(pts
+			(xy 219.71 116.84) (xy 237.49 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32408136-4ddf-468c-b57e-7e02de19b687")
+	)
+	(wire
+		(pts
+			(xy 125.73 55.88) (xy 125.73 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d992772-dade-4c00-8743-ea2646db1ecd")
+	)
+	(wire
+		(pts
+			(xy 171.45 116.84) (xy 189.23 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f4ac203-4422-4ff6-835b-81af99f8789d")
+	)
+	(wire
+		(pts
+			(xy 82.55 30.48) (xy 118.11 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "409a23a8-5d7f-48a5-a911-0780c2684a9d")
+	)
+	(wire
+		(pts
+			(xy 54.61 40.64) (xy 54.61 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41269694-43c7-4804-a8df-8abd862653d4")
+	)
+	(wire
+		(pts
+			(xy 133.35 116.84) (xy 133.35 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4181c4dd-7e9f-46b3-9e33-6bfdcec37a0a")
+	)
+	(wire
+		(pts
+			(xy 118.11 45.72) (xy 135.89 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42c13f29-d47a-412c-b023-7fb6b30ac487")
+	)
+	(wire
+		(pts
+			(xy 251.46 46.99) (xy 251.46 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43e8e330-a31a-4801-836c-6944b2c76ee2")
+	)
+	(wire
+		(pts
+			(xy 36.83 116.84) (xy 54.61 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "449c82ff-757a-4163-b92d-dd959d254304")
+	)
+	(wire
+		(pts
+			(xy 110.49 40.64) (xy 110.49 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45879230-7320-47e1-afd5-ca1aadce888a")
+	)
+	(wire
+		(pts
+			(xy 54.61 46.99) (xy 72.39 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45996b36-4e1a-444d-9edf-7123d57cc3cd")
+	)
+	(wire
+		(pts
+			(xy 236.22 55.88) (xy 236.22 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4608a929-fc62-4639-a430-a1f205b8474b")
+	)
+	(wire
+		(pts
+			(xy 233.68 46.99) (xy 251.46 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46275cfa-ede9-4537-9eb2-34992849400a")
+	)
+	(wire
+		(pts
+			(xy 208.28 45.72) (xy 226.06 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47a57786-1c00-4c11-ae4a-7612c318af72")
+	)
+	(wire
+		(pts
+			(xy 64.77 76.2) (xy 82.55 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49b99e2f-1511-4af2-96e5-a86f3835b2ef")
+	)
+	(wire
+		(pts
+			(xy 143.51 25.4) (xy 143.51 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bd686f4-0dc6-4cdb-a98e-5d41b815ec5d")
+	)
+	(wire
+		(pts
+			(xy 146.05 71.12) (xy 146.05 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d18ef8b-944f-4efc-ab79-6da34e673ca1")
+	)
+	(wire
+		(pts
+			(xy 215.9 62.23) (xy 233.68 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e17d97d-5c5b-4ef9-9730-870edecf8266")
+	)
+	(wire
+		(pts
+			(xy 226.06 30.48) (xy 243.84 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f411e23-0030-425f-b7d1-e515c005a498")
+	)
+	(wire
+		(pts
+			(xy 39.37 71.12) (xy 39.37 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51c6ecaa-f34f-496c-a61d-501bb2aff763")
+	)
+	(wire
+		(pts
+			(xy 74.93 40.64) (xy 74.93 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53585c14-227c-4f96-85d3-9569b45cf69c")
+	)
+	(wire
+		(pts
+			(xy 128.27 55.88) (xy 128.27 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54b8017d-7623-411f-afc5-8de7ea6cf724")
+	)
+	(wire
+		(pts
+			(xy 198.12 25.4) (xy 198.12 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57f22136-2958-453e-8b15-3de03a4938ae")
+	)
+	(wire
+		(pts
+			(xy 143.51 55.88) (xy 143.51 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d50f282-51f2-4720-b0ca-481bd4b9d09a")
+	)
+	(wire
+		(pts
+			(xy 233.68 31.75) (xy 251.46 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fc8fb6f-e7c2-49f3-8075-e1428eff82eb")
+	)
+	(wire
+		(pts
+			(xy 251.46 31.75) (xy 251.46 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "625860a1-73d2-461a-a7bc-ab02c57513a7")
+	)
+	(wire
+		(pts
+			(xy 57.15 25.4) (xy 57.15 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62760bbd-42a0-474d-9915-251a0e812ad8")
+	)
+	(wire
+		(pts
+			(xy 125.73 46.99) (xy 143.51 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63cbfaf3-128e-4ede-8d4f-ae55872d5f99")
+	)
+	(wire
+		(pts
+			(xy 198.12 46.99) (xy 215.9 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66420d6c-8610-47fb-a0a7-79f39494be62")
+	)
+	(wire
+		(pts
+			(xy 233.68 40.64) (xy 233.68 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66b91e61-9b9d-41d9-96e4-2d115595965f")
+	)
+	(wire
+		(pts
+			(xy 215.9 77.47) (xy 233.68 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69c0f003-e64d-49a7-abc5-cbe6c29ed519")
+	)
+	(wire
+		(pts
+			(xy 29.21 30.48) (xy 46.99 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69f4afc4-928d-49c3-a088-cfce12997392")
+	)
+	(wire
+		(pts
+			(xy 146.05 55.88) (xy 146.05 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b276b02-2f98-4eaf-9a1e-cb223ec9b614")
+	)
+	(wire
+		(pts
+			(xy 125.73 62.23) (xy 143.51 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6dd6b5dd-70b0-41ee-9298-2743a34e0ce0")
+	)
+	(wire
+		(pts
+			(xy 135.89 45.72) (xy 153.67 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70b0517e-9073-43b4-b36d-34364d0bb1b1")
+	)
+	(wire
+		(pts
+			(xy 72.39 46.99) (xy 90.17 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71084367-145d-4dd8-9212-b5d8c60f9709")
+	)
+	(wire
+		(pts
+			(xy 161.29 31.75) (xy 161.29 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71f13534-58e6-45c5-aa5b-37968d803274")
+	)
+	(wire
+		(pts
+			(xy 215.9 25.4) (xy 215.9 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72c5355a-c75e-4561-b0aa-5db59b2a9c22")
+	)
+	(wire
+		(pts
+			(xy 236.22 78.74) (xy 236.22 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77499e82-9fc1-408a-bbca-9e23535669f6")
+	)
+	(wire
+		(pts
+			(xy 29.21 76.2) (xy 46.99 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77632881-a600-4f6a-a8df-49bc26ce9d5e")
+	)
+	(wire
+		(pts
+			(xy 153.67 76.2) (xy 190.5 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "781b15a2-66ce-4292-8cf7-8602523a8969")
+	)
+	(wire
+		(pts
+			(xy 153.67 45.72) (xy 190.5 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79e50ed6-2974-499b-ac91-6b0b1ad5fc0c")
+	)
+	(wire
+		(pts
+			(xy 115.57 110.49) (xy 115.57 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ac4e632-66a1-404f-b1b5-c84a0b62a089")
+	)
+	(wire
+		(pts
+			(xy 90.17 46.99) (xy 90.17 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b138c00-0d60-41c2-a5cc-f5dad4ee4069")
+	)
+	(wire
+		(pts
+			(xy 72.39 40.64) (xy 72.39 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b489556-546a-45cb-9d56-abcffc36c234")
+	)
+	(wire
+		(pts
+			(xy 182.88 78.74) (xy 182.88 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e2c07bb-4bc7-4abc-a82f-4cb629613138")
+	)
+	(wire
+		(pts
+			(xy 161.29 46.99) (xy 161.29 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ecde0c2-1148-4e69-9eb9-31e12c4eae71")
+	)
+	(wire
+		(pts
+			(xy 72.39 31.75) (xy 90.17 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8038c506-82b4-45b9-95c1-8b21fcd6dcf2")
+	)
+	(wire
+		(pts
+			(xy 54.61 25.4) (xy 54.61 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80f014a2-9eeb-4a60-ad45-3e124310bef1")
+	)
+	(wire
+		(pts
+			(xy 82.55 60.96) (xy 118.11 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8237c607-b5b9-4bee-817f-0c6c50692fa4")
+	)
+	(wire
+		(pts
+			(xy 82.55 45.72) (xy 118.11 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8264152d-8437-47ed-ac7f-02a8099d2cea")
+	)
+	(wire
+		(pts
+			(xy 251.46 77.47) (xy 251.46 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83e83399-10be-45ee-8e70-07bb46129e86")
+	)
+	(wire
+		(pts
+			(xy 36.83 55.88) (xy 36.83 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85d06244-3807-4587-9bbf-69091716fded")
+	)
+	(wire
+		(pts
+			(xy 200.66 25.4) (xy 200.66 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "860c8a84-cb10-4fae-9eca-ad4fc343130f")
+	)
+	(wire
+		(pts
+			(xy 171.45 110.49) (xy 171.45 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88a038df-66d9-4838-b726-f23499b3b6d8")
+	)
+	(wire
+		(pts
+			(xy 74.93 25.4) (xy 74.93 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88a7b8da-08fe-4106-80db-9c589b179b15")
+	)
+	(wire
+		(pts
+			(xy 97.79 116.84) (xy 115.57 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8917a545-1411-489a-a0d6-8884a27c401b")
+	)
+	(wire
+		(pts
+			(xy 215.9 31.75) (xy 233.68 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89cd6691-b689-4888-9cda-cdcae432d8b1")
+	)
+	(wire
+		(pts
+			(xy 146.05 25.4) (xy 146.05 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a732d91-4cf5-4caa-8e00-e364271929d1")
+	)
+	(wire
+		(pts
+			(xy 90.17 62.23) (xy 90.17 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b737d81-e665-42d9-8d70-395e042374f7")
+	)
+	(wire
+		(pts
+			(xy 39.37 118.11) (xy 39.37 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c293671-cbdd-4209-8d98-ea888cc5631d")
+	)
+	(wire
+		(pts
+			(xy 237.49 116.84) (xy 237.49 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c934d1e-a2c8-4960-9fa7-5ea2be8e520c")
+	)
+	(wire
+		(pts
+			(xy 161.29 71.12) (xy 161.29 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8cf58f43-2a25-4867-8e97-eb837d87debf")
+	)
+	(wire
+		(pts
+			(xy 39.37 55.88) (xy 39.37 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f4bb42e-3241-4108-8894-cf1bcefc9915")
+	)
+	(wire
+		(pts
+			(xy 21.59 118.11) (xy 21.59 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "900c0cb1-ca3a-4e7f-bb48-9b8dc16a4442")
+	)
+	(wire
+		(pts
+			(xy 251.46 62.23) (xy 251.46 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9045b216-4a29-4e5f-993d-ace7f0465254")
+	)
+	(wire
+		(pts
+			(xy 46.99 60.96) (xy 64.77 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90992e38-ed74-4dcb-a59d-9eabe96657a3")
+	)
+	(wire
+		(pts
+			(xy 97.79 110.49) (xy 97.79 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90ae5b59-ced5-4280-b06b-0245edc8262a")
+	)
+	(wire
+		(pts
+			(xy 135.89 30.48) (xy 153.67 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9190aa35-9e14-428f-b469-dc6193288fc8")
+	)
+	(wire
+		(pts
+			(xy 21.59 25.4) (xy 21.59 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91c5f187-549f-43b4-ab13-20d05cbebc37")
+	)
+	(wire
+		(pts
+			(xy 198.12 31.75) (xy 215.9 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94a88ddd-3297-4bb2-85d8-b0334f845399")
+	)
+	(wire
+		(pts
+			(xy 72.39 71.12) (xy 72.39 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94b0864c-4173-462b-a6a1-eb26649f94c1")
+	)
+	(wire
+		(pts
+			(xy 226.06 45.72) (xy 243.84 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95244192-6032-4297-8f1a-44d778a151aa")
+	)
+	(wire
+		(pts
+			(xy 90.17 25.4) (xy 90.17 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95d4ab16-fe18-476a-b1bd-33223dc836af")
+	)
+	(wire
+		(pts
+			(xy 153.67 60.96) (xy 190.5 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9967def9-d6cf-4341-afcd-6b0408d1e77c")
+	)
+	(wire
+		(pts
+			(xy 29.21 60.96) (xy 46.99 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99de6984-5b14-4c50-85e4-ab7e3a43a646")
+	)
+	(wire
+		(pts
+			(xy 233.68 55.88) (xy 233.68 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ab07d0e-ba13-4b6f-9d16-bc6bba2a57e5")
+	)
+	(wire
+		(pts
+			(xy 54.61 77.47) (xy 72.39 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ddd1696-f252-49b7-8712-28f66cf3fd5e")
+	)
+	(wire
+		(pts
+			(xy 110.49 25.4) (xy 110.49 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e0d14bf-442a-4b9a-9e18-7799b24d908a")
+	)
+	(wire
+		(pts
+			(xy 90.17 77.47) (xy 90.17 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f6a89c5-8e13-4b86-8042-78e6088af5ae")
+	)
+	(wire
+		(pts
+			(xy 189.23 110.49) (xy 189.23 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9faa07d7-81d2-4fa6-99f6-8b85702b3fd9")
+	)
+	(wire
+		(pts
+			(xy 233.68 77.47) (xy 251.46 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0e7aa30-cf43-4693-860f-99c1e9c80a87")
+	)
+	(wire
+		(pts
+			(xy 226.06 60.96) (xy 243.84 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9b63d64-a65b-46d3-8d95-5c184e0f6bad")
+	)
+	(wire
+		(pts
+			(xy 36.83 40.64) (xy 36.83 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abfee872-f9c7-4134-825a-b8a5d236937a")
+	)
+	(wire
+		(pts
+			(xy 161.29 62.23) (xy 161.29 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adfcfc74-d624-4c26-9a15-374804c5bd8b")
+	)
+	(wire
+		(pts
+			(xy 128.27 25.4) (xy 128.27 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae4659ce-a240-4d52-b932-11e072a9479a")
+	)
+	(wire
+		(pts
+			(xy 54.61 62.23) (xy 72.39 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afe128e5-87f9-4900-9389-8f0f32a5ed5d")
+	)
+	(wire
+		(pts
+			(xy 39.37 40.64) (xy 39.37 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2a036cf-7297-4cbb-9157-0216a3755cf7")
+	)
+	(wire
+		(pts
+			(xy 64.77 45.72) (xy 82.55 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4f11874-c21d-4d38-82cc-5cd32d8e7c75")
+	)
+	(wire
+		(pts
+			(xy 54.61 55.88) (xy 54.61 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b820c8b1-00a5-45f7-a7c6-281feed21e73")
+	)
+	(wire
+		(pts
+			(xy 143.51 40.64) (xy 143.51 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba8733c9-1a05-4b30-b114-6a63c80647ae")
+	)
+	(wire
+		(pts
+			(xy 198.12 55.88) (xy 198.12 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbb6d86d-8808-4cd4-ae14-2a536858741d")
+	)
+	(wire
+		(pts
+			(xy 74.93 71.12) (xy 74.93 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcf94500-4097-465b-b69c-90745e0c1c25")
+	)
+	(wire
+		(pts
+			(xy 90.17 115.57) (xy 107.95 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd2c4290-93f9-4a48-b39f-cdf2a66486ee")
+	)
+	(wire
+		(pts
+			(xy 46.99 45.72) (xy 64.77 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd8a9a2b-fd4b-48ef-967f-e248893cf00d")
+	)
+	(wire
+		(pts
+			(xy 64.77 60.96) (xy 82.55 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be791c90-0928-4029-8e90-35ba5f097966")
+	)
+	(wire
+		(pts
+			(xy 110.49 55.88) (xy 110.49 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be8ec4a9-27ef-4549-9c72-a9e8726fd564")
+	)
+	(wire
+		(pts
+			(xy 54.61 31.75) (xy 72.39 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4d54fc5-815f-414a-af2d-f16bcdf6deb6")
+	)
+	(wire
+		(pts
+			(xy 200.66 55.88) (xy 200.66 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c590fb00-1176-4011-ae7f-37be8ee71f8f")
+	)
+	(wire
+		(pts
+			(xy 218.44 40.64) (xy 218.44 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c89a1bbd-5baf-435f-a56b-15d4d0a452f0")
+	)
+	(wire
+		(pts
+			(xy 125.73 40.64) (xy 125.73 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9cab621-121e-41a5-b2ef-ccbe6efb68ca")
+	)
+	(wire
+		(pts
+			(xy 57.15 71.12) (xy 57.15 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbb3032f-44c4-457e-87e7-01ffceb9a825")
+	)
+	(wire
+		(pts
+			(xy 128.27 40.64) (xy 128.27 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccbb7e97-e4c3-4a41-8754-267a0b1589a9")
+	)
+	(wire
+		(pts
+			(xy 46.99 30.48) (xy 64.77 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ceaf8569-faba-4307-a132-dfafd9b14919")
+	)
+	(wire
+		(pts
+			(xy 115.57 116.84) (xy 133.35 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cedbe77c-3ea0-4999-80fb-f5e523992747")
+	)
+	(wire
+		(pts
+			(xy 36.83 77.47) (xy 54.61 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cedc2869-1f8e-40b1-a6bc-4cd5243faea4")
+	)
+	(wire
+		(pts
+			(xy 236.22 25.4) (xy 236.22 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf8b634b-0afc-41c4-b558-81663cc312c2")
+	)
+	(wire
+		(pts
+			(xy 36.83 62.23) (xy 54.61 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5323bd6-f388-4f07-b444-63a3cb2974b3")
+	)
+	(wire
+		(pts
+			(xy 233.68 71.12) (xy 233.68 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5e5db46-b5ef-4fe2-90cd-bee0903ece6f")
+	)
+	(wire
+		(pts
+			(xy 64.77 30.48) (xy 82.55 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d646b76b-0f0b-45ee-8df0-4d6cd51d3ef6")
+	)
+	(wire
+		(pts
+			(xy 29.21 45.72) (xy 46.99 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d662602c-75a0-4156-b13f-e9b7cb2f3a44")
+	)
+	(wire
+		(pts
+			(xy 236.22 40.64) (xy 236.22 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d94e5117-825c-45eb-ab82-fbe77dbc6d9d")
+	)
+	(wire
+		(pts
+			(xy 54.61 71.12) (xy 54.61 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db14a4a0-3340-4dd7-be5c-f4f971d234c1")
+	)
+	(wire
+		(pts
+			(xy 190.5 45.72) (xy 208.28 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddaf373b-fc85-4da2-8570-640a1b2d397b")
+	)
+	(wire
+		(pts
+			(xy 36.83 25.4) (xy 36.83 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dec9bd35-2364-4f94-8268-da197dd878c9")
+	)
+	(wire
+		(pts
+			(xy 36.83 110.49) (xy 36.83 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2f2293d-89f1-4f6c-bc0b-b2eb7b3b376e")
+	)
+	(wire
+		(pts
+			(xy 21.59 55.88) (xy 21.59 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e353bf35-d291-45db-838c-7156ea6a37a4")
+	)
+	(wire
+		(pts
+			(xy 218.44 55.88) (xy 218.44 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e395ddbe-6348-4a9f-925f-f7132ee65ce2")
+	)
+	(wire
+		(pts
+			(xy 219.71 110.49) (xy 219.71 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6f23064-d332-4ace-8598-3dff88e1132d")
+	)
+	(wire
+		(pts
+			(xy 21.59 71.12) (xy 21.59 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e717f1ff-04b1-4d49-8570-7b50ece4a776")
+	)
+	(wire
+		(pts
+			(xy 218.44 25.4) (xy 218.44 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7b55d9a-da24-4484-8a43-276a185b5b28")
+	)
+	(wire
+		(pts
+			(xy 107.95 115.57) (xy 125.73 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9b7745a-dd7c-4e95-a1e2-f1cdf747c868")
+	)
+	(wire
+		(pts
+			(xy 143.51 46.99) (xy 161.29 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebef35a1-055d-47f6-a212-a7ed89c0e512")
+	)
+	(wire
+		(pts
+			(xy 182.88 55.88) (xy 182.88 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eea89a99-9dcc-4e35-852e-46f67d710dee")
+	)
+	(wire
+		(pts
+			(xy 146.05 40.64) (xy 146.05 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef61567a-44b5-4a55-9ce1-76c96553caac")
+	)
+	(wire
+		(pts
+			(xy 118.11 60.96) (xy 135.89 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f02efad5-8f2f-4a2b-a751-756f168e8fa3")
+	)
+	(wire
+		(pts
+			(xy 135.89 60.96) (xy 153.67 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f26e89eb-1d81-4f25-b2e4-c33dbdb226a7")
+	)
+	(wire
+		(pts
+			(xy 182.88 25.4) (xy 182.88 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f60e8db8-385e-4509-a248-096ec1da3800")
+	)
+	(wire
+		(pts
+			(xy 72.39 55.88) (xy 72.39 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa139ec7-4cdc-4ace-b221-c85111d23528")
+	)
+	(wire
+		(pts
+			(xy 215.9 55.88) (xy 215.9 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb67b047-4861-4da6-99ad-1ed7c75fa1dd")
+	)
+	(wire
+		(pts
+			(xy 198.12 40.64) (xy 198.12 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbfcadc9-384e-4559-80c3-b5fd90f9a9f0")
+	)
+	(wire
+		(pts
+			(xy 208.28 76.2) (xy 226.06 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc803706-ad4d-4f4e-a5ed-7d3fedaf8791")
+	)
+	(wire
+		(pts
+			(xy 29.21 115.57) (xy 46.99 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcc2ec99-0525-480c-8ba9-1f6717e0bb79")
+	)
+	(wire
+		(pts
+			(xy 200.66 40.64) (xy 200.66 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd371974-b191-4a1b-adee-613e06bbf779")
+	)
+	(wire
+		(pts
+			(xy 218.44 78.74) (xy 218.44 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd6e1c41-892b-401e-996d-cc694f984da8")
+	)
+	(wire
+		(pts
+			(xy 163.83 115.57) (xy 181.61 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdbda799-0dab-4812-b156-566cc42dd6ab")
+	)
+	(wire
+		(pts
+			(xy 190.5 30.48) (xy 208.28 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff15b3f8-093e-4c73-84fe-4742f51d3782")
+	)
+	(wire
+		(pts
+			(xy 215.9 71.12) (xy 215.9 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff3bf13b-160c-4ce8-a9f9-e83b02fea2a8")
+	)
+	(wire
+		(pts
+			(xy 198.12 62.23) (xy 215.9 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fff0804c-88f6-49e7-af84-1717c04580ba")
+	)
+	(global_label "M_DRIVE0"
+		(shape input)
+		(at 161.29 31.75 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1bb99251-539e-4f75-9184-c56a06655103")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.2861 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "S1_SENSE2"
+		(shape input)
+		(at 218.44 78.74 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1c469e80-1e31-4ec2-9ea6-b097734e2742")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 218.44 92.3688 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "M_DRIVE1"
+		(shape input)
+		(at 161.29 46.99 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "27fb20c0-c402-4e85-beab-a68f24944ac6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.2861 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "M_SENSE2"
+		(shape input)
+		(at 146.05 80.01 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "288bc660-f2fb-47f1-a038-30259ead2cef")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 146.05 92.6712 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "S1_DRIVE3"
+		(shape input)
+		(at 237.49 116.84 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2d773398-c80e-4011-a2c1-d396cb626511")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 250.4537 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "S0_SENSE0"
+		(shape input)
+		(at 21.59 80.01 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3c8002aa-1ed8-4a6f-b114-99755f15bc1e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 21.59 93.6388 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "M_DRIVE3"
+		(shape input)
+		(at 161.29 77.47 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4328544a-5340-4392-afd0-37616eb9bbb6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.2861 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "S1_SENSE1"
+		(shape input)
+		(at 200.66 78.74 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4467e2c0-152a-4645-92e7-805d3e14978f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 200.66 92.3688 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "M_DRIVE2"
+		(shape input)
+		(at 161.29 62.23 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4f5628ac-fa28-4c96-87da-7b0a28dedf74")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.2861 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "S1_DRIVE2"
+		(shape input)
+		(at 251.46 62.23 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "524b0db7-27a5-4e8d-b71e-5c6303f361e2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 264.4237 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "S0_DRIVE0"
+		(shape input)
+		(at 90.17 31.75 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "610c4b01-03e7-4cf2-9742-7c5228d45f5e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 103.1337 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "S0_DRIVE3"
+		(shape input)
+		(at 90.17 77.47 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "61a5c7cd-dc89-44e0-a310-9db04a96e3de")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 103.1337 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "M_SENSE0"
+		(shape input)
+		(at 110.49 80.01 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "718b7274-d4a8-4ddf-9337-b67ddf2fa79c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.49 92.6712 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "S1_DRIVE3"
+		(shape input)
+		(at 133.35 116.84 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "73a549bf-2370-4164-81b2-369f29a1e2b0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 146.3137 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "S0_DRIVE1"
+		(shape input)
+		(at 90.17 46.99 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "743353d9-5fe4-41b3-aa53-914f949efcb2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 103.1337 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "S0_SENSE2"
+		(shape input)
+		(at 57.15 80.01 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "84412670-ce7f-454d-9303-c2997c4f42d3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 57.15 93.6388 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "M_SENSE1"
+		(shape input)
+		(at 128.27 80.01 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8b4a1e58-8c98-4f3d-b24a-4c8641ad3ff4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 128.27 92.6712 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "S0_SENSE1"
+		(shape input)
+		(at 39.37 80.01 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9205f882-5a65-4421-90e0-d6356cb6bbd2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 39.37 93.6388 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "S1_SENSE2"
+		(shape input)
+		(at 21.59 118.11 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a04fda94-3f5f-47de-8d19-b42c8f7cf19b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 21.59 131.7388 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "S1_SENSE0"
+		(shape input)
+		(at 182.88 78.74 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a3689545-a80c-4715-a3d0-4ced648deb5f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 182.88 92.3688 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "S1_SENSE3"
+		(shape input)
+		(at 39.37 118.11 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ace1bb7f-976a-4185-99d0-7139ef9d1484")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 39.37 131.7388 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "S1_DRIVE2"
+		(shape input)
+		(at 54.61 116.84 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b359218d-78f3-43a6-ac7a-ceddf8c3a137")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 67.5737 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "S1_DRIVE0"
+		(shape input)
+		(at 251.46 31.75 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bb1c4798-2b92-4f0d-ac10-bb229e917622")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 264.4237 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "S1_DRIVE1"
+		(shape input)
+		(at 251.46 46.99 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bfc2872f-c981-4045-8dfa-ff54aa2a1b13")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 264.4237 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "S1_DRIVE3"
+		(shape input)
+		(at 189.23 115.57 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d0ade041-c33c-4b4c-8ed9-d37aab58e63a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 202.1937 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "S0_DRIVE2"
+		(shape input)
+		(at 90.17 62.23 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "db902f41-504e-467d-997c-09ee6589cd7e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 103.1337 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "S1_DRIVE3"
+		(shape input)
+		(at 251.46 77.47 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e484e96a-02a0-4964-ae06-ff866bde0b3f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 264.4237 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "S1_SENSE3"
+		(shape input)
+		(at 236.22 78.74 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e61335e0-d8b7-4f71-baeb-8c00ad5fa7c5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 236.22 92.3688 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "S0_SENSE3"
+		(shape input)
+		(at 74.93 80.01 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "eef15d21-2e5c-4afc-a1e4-6aec09f818d9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 74.93 93.6388 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 82.55 25.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "00f0bb7d-b69c-4fb8-b700-9d67a825a191")
+		(property "Reference" "SW4"
+			(at 82.55 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 82.55 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 82.55 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.55 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 82.55 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0eac828a-c804-4213-b48b-0b2148ea2b29")
+		)
+		(pin "3"
+			(uuid "76a0ca4a-969b-44ac-a27e-c6b264315f86")
+		)
+		(pin "1"
+			(uuid "4aeeef3f-bc39-4972-a0c0-56182ab20116")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 163.83 110.49 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "02768210-7864-4dad-ad02-24df7514b07c")
+		(property "Reference" "SW48"
+			(at 163.83 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 163.83 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 163.83 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 163.83 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f1867465-f2d6-47a8-9511-e6126fd31cd1")
+		)
+		(pin "3"
+			(uuid "80de77be-8668-4909-af58-ee8b55fdbf9f")
+		)
+		(pin "1"
+			(uuid "6456a313-a3ac-4de2-a345-ad13829834ff")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 243.84 25.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "11b82c6c-fefe-4dab-977b-b14bd06cbc3c")
+		(property "Reference" "SW11"
+			(at 243.84 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 243.84 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 243.84 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 243.84 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0f57e411-43d2-437d-8874-91873fff46b8")
+		)
+		(pin "3"
+			(uuid "f0de0ec8-8c02-4adf-9bc4-453a46abf523")
+		)
+		(pin "1"
+			(uuid "17665f26-cc36-4817-a63b-85b86be88f93")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 181.61 110.49 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1373afa5-58cd-4fbf-b755-417125ddf757")
+		(property "Reference" "SW49"
+			(at 181.61 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 181.61 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 181.61 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 181.61 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8d2498e4-390f-411d-9a84-22a2058f3746")
+		)
+		(pin "3"
+			(uuid "5d251380-8640-4976-82ac-0a1b901650a5")
+		)
+		(pin "1"
+			(uuid "407984ce-61b6-404a-92a5-5b099f042781")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 229.87 110.49 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "17bba304-9525-45c7-89e0-919429c5ec34")
+		(property "Reference" "SW51"
+			(at 229.87 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 229.87 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 229.87 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.87 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 229.87 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5f295ea5-d824-45a9-a1b6-653041f4f522")
+		)
+		(pin "3"
+			(uuid "03a76c8e-ac3f-46ab-9dad-6e3047979d69")
+		)
+		(pin "1"
+			(uuid "5a95b6db-f9c3-4360-94fd-9dcbbfc9dd68")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 82.55 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1dbc3139-fc50-4392-8095-0aa867958a3e")
+		(property "Reference" "SW16"
+			(at 82.55 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 82.55 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 82.55 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.55 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 82.55 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "bd1ca4f3-b112-4713-8445-23588f524dc1")
+		)
+		(pin "3"
+			(uuid "f1477a46-2221-45d6-ac4c-a1cb17320da3")
+		)
+		(pin "1"
+			(uuid "67f907ea-0bd0-4fd5-a94e-2f55bfeb1b51")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 46.99 25.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1eb66867-dcab-4eac-aa5a-81d6811606ad")
+		(property "Reference" "SW2"
+			(at 46.99 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 46.99 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 46.99 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.99 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 46.99 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "04e40667-a95f-40b7-aa82-3247dc22d3b5")
+		)
+		(pin "3"
+			(uuid "4d9b046d-19c2-404e-ac15-f947a9289382")
+		)
+		(pin "1"
+			(uuid "0e13a714-bc85-411f-96aa-3bfa5266f9ca")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 29.21 71.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "242de46e-6145-43ad-ba03-2bf007afe050")
+		(property "Reference" "SW35"
+			(at 29.21 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 29.21 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 29.21 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 29.21 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6c7a74f0-6c32-433a-850a-3058b11e3290")
+		)
+		(pin "3"
+			(uuid "2e867786-0265-443a-8a89-803f9abf5d1b")
+		)
+		(pin "1"
+			(uuid "dc911b2d-cb23-4ab7-9c5f-5a0f353c1cf5")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 64.77 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2aff7cb4-d816-4c36-8b06-5e348ac8f6d3")
+		(property "Reference" "SW15"
+			(at 64.77 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 64.77 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 64.77 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 64.77 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 64.77 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b7248b67-c267-4a96-8a85-e8dece129058")
+		)
+		(pin "3"
+			(uuid "b72f6167-f40f-4f77-9af3-984a5ada9ce6")
+		)
+		(pin "1"
+			(uuid "4bb2f83e-5e63-46a7-a261-3bc2b0566faa")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 190.5 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "309f9edf-ec0a-4b2c-9b58-c02f079f9b9c")
+		(property "Reference" "SW20"
+			(at 190.5 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 190.5 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 190.5 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f0e96f20-d4c9-4932-b451-fd365fc8be12")
+		)
+		(pin "3"
+			(uuid "5cb1b9c2-5dcd-4e0d-bd2f-fc54cba46c8d")
+		)
+		(pin "1"
+			(uuid "381e47ba-3cb9-4d0c-924a-abbee444ea45")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 107.95 110.49 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "389f2e06-43ba-4cfa-8b7c-e2ae1a494ab4")
+		(property "Reference" "SW46"
+			(at 107.95 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 107.95 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 107.95 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 107.95 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a4ce407e-ac1e-47ba-8c9d-50324f9cffa9")
+		)
+		(pin "3"
+			(uuid "b9cbb0f3-02ed-454b-bb77-b22b1f3a2c64")
+		)
+		(pin "1"
+			(uuid "04fbcdd7-fa6f-4779-b101-cf24f90bdf74")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 82.55 71.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3c3b4e0f-6dd7-4b81-b1d3-1152d7f28fa1")
+		(property "Reference" "SW38"
+			(at 82.55 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 82.55 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 82.55 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.55 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 82.55 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "dd5711b4-1f74-496b-838c-c4fea98bbf02")
+		)
+		(pin "3"
+			(uuid "541bcee6-d781-4dd4-921f-e48c02f44e28")
+		)
+		(pin "1"
+			(uuid "0afc63f7-64ff-40e4-aae4-a462e5a49e91")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 208.28 55.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3ea3f502-5d60-442f-a656-0846a7f58a4c")
+		(property "Reference" "SW32"
+			(at 208.28 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 208.28 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 208.28 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 208.28 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ad1b1cc9-2f02-497a-bd75-e6245df5f830")
+		)
+		(pin "3"
+			(uuid "0a04ea7d-501f-4602-a3ad-64d596f6c563")
+		)
+		(pin "1"
+			(uuid "64a410c4-8210-42b7-a7e7-3d07281f0894")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 46.99 71.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3f3c35e3-65b4-4d85-b317-12d51f9d27e7")
+		(property "Reference" "SW36"
+			(at 46.99 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 46.99 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 46.99 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.99 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 46.99 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d336d295-82d6-4757-8fd7-c55bf39616ee")
+		)
+		(pin "3"
+			(uuid "943f91d9-4548-4a25-947a-80763085430f")
+		)
+		(pin "1"
+			(uuid "be889bcd-e49e-4d0d-bb06-ca9cc7add13b")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 153.67 71.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "410c11e6-1b08-4939-a1df-8ea0e5b91970")
+		(property "Reference" "SW39"
+			(at 153.67 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 153.67 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 153.67 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 153.67 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a5d66e3a-0886-426c-a6b1-fccf8eca18ca")
+		)
+		(pin "3"
+			(uuid "4a9d64b5-bc4d-4fd0-a4f1-58dbfd994f10")
+		)
+		(pin "1"
+			(uuid "c7345d5e-badd-4307-aff3-3de684113588")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 190.5 25.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "53164dad-80f8-4e5c-bd7e-60eb5439e61b")
+		(property "Reference" "SW8"
+			(at 190.5 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 190.5 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 190.5 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9a4ce55f-e38d-45de-afae-08474ad86b33")
+		)
+		(pin "3"
+			(uuid "d02ac2e2-0888-4092-b4d9-35a7961ff453")
+		)
+		(pin "1"
+			(uuid "22b630f6-1d2d-4073-95fe-6d6fd38653b3")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 153.67 55.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5aa91cf8-a740-4c65-be59-b890913d0c3f")
+		(property "Reference" "SW30"
+			(at 153.67 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 153.67 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 153.67 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 153.67 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2248fcb4-6fe0-4bf0-b629-e2f2d7ae6fd3")
+		)
+		(pin "3"
+			(uuid "1f2b02d9-8739-4961-9ec7-2f2fcf339ee3")
+		)
+		(pin "1"
+			(uuid "45c252f7-819a-485e-b4c9-d1996c41c997")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 29.21 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "65615043-8574-4ba5-b38b-822b30c5b5c4")
+		(property "Reference" "SW13"
+			(at 29.21 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 29.21 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 29.21 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 29.21 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "10e08913-3917-4925-bcc4-c1c29969c1c8")
+		)
+		(pin "3"
+			(uuid "45f0d52a-da94-4545-9a44-b20589fcb437")
+		)
+		(pin "1"
+			(uuid "e00d1fb3-06ee-4b49-8f76-6d513b7158f6")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 135.89 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6561f015-c353-4046-9812-5a4de7e88bd0")
+		(property "Reference" "SW18"
+			(at 135.89 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 135.89 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 135.89 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 135.89 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3addfc45-0371-4f52-8f37-fd0f05ae9bd4")
+		)
+		(pin "3"
+			(uuid "0335ad58-b62f-44c6-a22f-220f92212ae8")
+		)
+		(pin "1"
+			(uuid "912f3014-ad11-4fd8-98ed-3067257c49bc")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 135.89 25.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ad8d14b-4781-4462-825f-c43baaf6c487")
+		(property "Reference" "SW6"
+			(at 135.89 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 135.89 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 135.89 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 135.89 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4ae47205-f541-47d3-937d-7ec4cc43b75b")
+		)
+		(pin "3"
+			(uuid "23b7f3af-6930-4d38-b422-afe62345d9ae")
+		)
+		(pin "1"
+			(uuid "a8546cc6-3809-492c-a93d-9f9e8059fd61")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 226.06 71.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6cd5a72e-55f2-4f33-8618-4aab415e854d")
+		(property "Reference" "SW42"
+			(at 226.06 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 226.06 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 226.06 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "05527711-e5ed-40e9-b616-7407281bc53f")
+		)
+		(pin "3"
+			(uuid "c8277c56-180d-49c5-877b-2a0db4e0227c")
+		)
+		(pin "1"
+			(uuid "89d3c032-9266-49cd-b240-b2276f45b034")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 153.67 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6f336418-026b-4ab0-8ec7-b8912f8626ed")
+		(property "Reference" "SW19"
+			(at 153.67 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 153.67 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 153.67 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 153.67 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "48025efc-da19-4917-ba77-7e45aa48c4e0")
+		)
+		(pin "3"
+			(uuid "619bb636-cb36-4d87-b9a1-f46f9af8c557")
+		)
+		(pin "1"
+			(uuid "6f08ac7e-ca81-4792-84e9-b3f9d3a9cc6a")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 243.84 55.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7436c7bc-747b-4315-af77-d99cb57a624e")
+		(property "Reference" "SW23"
+			(at 243.84 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 243.84 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 243.84 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 243.84 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "fea0e0bd-f0fb-4ca9-b4bd-9b7f411217c7")
+		)
+		(pin "3"
+			(uuid "238bbea8-cd6a-4c9e-a0b8-693cf2b27f53")
+		)
+		(pin "1"
+			(uuid "1e39c170-3903-4199-aad3-b873c862c56f")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 212.09 110.49 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "766d15c5-b12f-4878-86e4-b26670c88fac")
+		(property "Reference" "SW50"
+			(at 212.09 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 212.09 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 212.09 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 212.09 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 212.09 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b781b7fb-8b78-4a05-8ff8-e9abb71022b4")
+		)
+		(pin "3"
+			(uuid "f4fc9ff0-c0f7-477a-bb5f-eae33ebe88cc")
+		)
+		(pin "1"
+			(uuid "0e83cf77-d43c-44b4-a302-30d36185e22e")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 64.77 25.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "789b0f51-a177-4b10-a622-accabc63b760")
+		(property "Reference" "SW3"
+			(at 64.77 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 64.77 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 64.77 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 64.77 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 64.77 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "610a8daa-3c58-4c48-96fa-c03c9a5cfd3f")
+		)
+		(pin "3"
+			(uuid "ed56e857-1614-4e43-a624-618d46b89c01")
+		)
+		(pin "1"
+			(uuid "395d507f-03ea-44c7-8925-5452dc264bf9")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 208.28 25.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7b0506ff-a791-43f5-b6be-56019e607ffc")
+		(property "Reference" "SW9"
+			(at 208.28 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 208.28 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 208.28 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 208.28 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8b46cd29-fe41-4b49-935f-ec4c5a2284ff")
+		)
+		(pin "3"
+			(uuid "5ff6a46d-9267-4d1a-8496-341aa8c28e22")
+		)
+		(pin "1"
+			(uuid "060b8947-f810-41d1-a12c-3bf5bbf17cb6")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 226.06 25.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7d2df8ad-b164-4505-9614-51eac80451f5")
+		(property "Reference" "SW10"
+			(at 226.06 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 226.06 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 226.06 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "169ea2e9-783a-4409-b0db-34e2c3cce581")
+		)
+		(pin "3"
+			(uuid "f5f52f98-529a-40e7-8619-645ea4884f1f")
+		)
+		(pin "1"
+			(uuid "43187a96-4a98-4046-beb7-87c760598c5c")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 64.77 71.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "848aa21b-76a6-4f6c-89ae-18f26f33d180")
+		(property "Reference" "SW37"
+			(at 64.77 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 64.77 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 64.77 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 64.77 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 64.77 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "64954dcf-94c1-4860-84ef-68250b2725c1")
+		)
+		(pin "3"
+			(uuid "2dbf5d3f-42f6-498e-a65d-0158d524778c")
+		)
+		(pin "1"
+			(uuid "243bbde0-f035-4c95-90f3-2d293600a6d3")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 64.77 55.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8eaa75e5-55d5-458b-9960-3686047dda31")
+		(property "Reference" "SW26"
+			(at 64.77 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 64.77 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 64.77 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 64.77 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 64.77 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "be6b4569-5d69-44b7-b45d-c7f2353611bd")
+		)
+		(pin "3"
+			(uuid "fe0067c0-0c73-4fe9-84e7-8638da52b329")
+		)
+		(pin "1"
+			(uuid "ff7ec192-a975-4e77-8769-1de161890e25")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 243.84 71.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9217972b-0dac-4a4d-a45c-fabaf04b8a5f")
+		(property "Reference" "SW34"
+			(at 243.84 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 243.84 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 243.84 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 243.84 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "21572bab-e0cb-46cf-8809-de74727825de")
+		)
+		(pin "3"
+			(uuid "8dfca9ba-d359-486c-833a-c2daed596b01")
+		)
+		(pin "1"
+			(uuid "1648ee76-2fef-4fc8-a5fe-f4b30f1bdb9a")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 29.21 110.49 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "948c658f-66be-406a-a446-3696f489c3b2")
+		(property "Reference" "SW43"
+			(at 29.21 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 29.21 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 29.21 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 29.21 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4e918c1f-d09f-4b56-aff2-cdf641f0873a")
+		)
+		(pin "3"
+			(uuid "3d745b33-678a-44dc-9b16-a16e67b5d755")
+		)
+		(pin "1"
+			(uuid "0e0950e1-0529-4851-9526-27004c406dec")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 135.89 55.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9786cee9-8943-4a39-a9dd-7d350005c266")
+		(property "Reference" "SW29"
+			(at 135.89 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 135.89 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 135.89 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 135.89 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e9e30ad7-c28f-4412-ac21-a9bacc5da090")
+		)
+		(pin "3"
+			(uuid "95257edb-d9c9-4a89-b1b7-f3123638d1ef")
+		)
+		(pin "1"
+			(uuid "3e260149-6ab7-46d2-b41b-a2d269b5e1b0")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 46.99 55.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9fca338b-0c87-41a2-8f2e-def89f672091")
+		(property "Reference" "SW25"
+			(at 46.99 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 46.99 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 46.99 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.99 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 46.99 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "edf7f413-df5b-4caa-ae61-6dd2a3dd16f0")
+		)
+		(pin "3"
+			(uuid "495b7b73-1939-4d9b-a797-ddcc987fb0fa")
+		)
+		(pin "1"
+			(uuid "8710b8c3-9cae-4ef8-beb3-d0e428d729ea")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 125.73 110.49 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a09bee82-721a-4e46-96dc-523604127853")
+		(property "Reference" "SW47"
+			(at 125.73 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 125.73 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 125.73 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 125.73 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ad722f91-8119-4021-9740-55f15fbd8d36")
+		)
+		(pin "3"
+			(uuid "a869fab7-dcba-4bf5-ba06-99f134be3dac")
+		)
+		(pin "1"
+			(uuid "5aecdf32-09d3-4158-a070-820651a383cc")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 153.67 25.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a4cd12d5-d541-4499-bc00-15f768c063cd")
+		(property "Reference" "SW7"
+			(at 153.67 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 153.67 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 153.67 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 153.67 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 153.67 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5c016603-c1b3-432d-95f2-fb6e57094536")
+		)
+		(pin "3"
+			(uuid "b0c5bc0f-2bf9-4d17-889a-efe5e8f4b63f")
+		)
+		(pin "1"
+			(uuid "094a8d10-5326-43ab-97de-9e5c04186386")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 46.99 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a62a3ea7-96cf-43d4-a17a-d9209cead486")
+		(property "Reference" "SW14"
+			(at 46.99 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 46.99 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 46.99 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.99 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 46.99 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "bd20c3ee-e52c-498a-aa5e-273cffb5c828")
+		)
+		(pin "3"
+			(uuid "7a0d32f2-4322-4950-9e79-f51a2752c3b6")
+		)
+		(pin "1"
+			(uuid "4b8cc7fa-5e3f-40ee-a0f7-104293bc03fe")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 118.11 55.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "adf27f79-d463-4637-b077-26176c9bb481")
+		(property "Reference" "SW28"
+			(at 118.11 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 118.11 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 118.11 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 118.11 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0741dd27-feea-4b75-8361-02699ba59c62")
+		)
+		(pin "3"
+			(uuid "cba30c9b-7166-41c4-b679-eaa8893ef2cb")
+		)
+		(pin "1"
+			(uuid "73b26de0-9976-49ae-abbd-aa1708d70690")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 226.06 55.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b13be8c6-331b-47f0-b33a-8f482c21ee46")
+		(property "Reference" "SW33"
+			(at 226.06 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 226.06 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 226.06 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "65ec9f0f-67a5-43fe-b87e-4ecc2de9e89a")
+		)
+		(pin "3"
+			(uuid "8e9c8cb8-f670-49b6-b8dd-cebc4b9869e8")
+		)
+		(pin "1"
+			(uuid "ffb44583-a121-4dde-9c60-0dab277ca27f")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 190.5 71.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b2d807bb-6521-4582-ba0c-1b7e76881297")
+		(property "Reference" "SW40"
+			(at 190.5 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 190.5 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 190.5 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e36c0085-8973-4ffa-b2b9-4db5298ccb2e")
+		)
+		(pin "3"
+			(uuid "03acfe00-af77-40b8-8b3c-8310a6bc2bc9")
+		)
+		(pin "1"
+			(uuid "c4d5e596-1d5f-4527-8150-ac0da42895cb")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 226.06 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cb64e327-1c13-4b94-8172-43ef18576092")
+		(property "Reference" "SW22"
+			(at 226.06 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 226.06 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 226.06 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8d8437f9-15c5-429d-9410-f5889a3456e5")
+		)
+		(pin "3"
+			(uuid "78fe74a2-6ad4-4cfa-a925-66e42f84c259")
+		)
+		(pin "1"
+			(uuid "9c92e64a-56bb-4275-9792-68f307aa8b9e")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 118.11 25.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cdf6e930-8438-477f-bc09-83604ae8f4f7")
+		(property "Reference" "SW5"
+			(at 118.11 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 118.11 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 118.11 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 118.11 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5cf139e1-d897-4ab6-976b-9c3704ef20b3")
+		)
+		(pin "3"
+			(uuid "e0da380b-8e0b-40a1-8a4b-7b2c93f0b5a4")
+		)
+		(pin "1"
+			(uuid "90edcdb8-a5f7-4650-8840-4127710f9abb")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 190.5 55.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d0b18047-df51-428d-861c-36e2b3b33c45")
+		(property "Reference" "SW31"
+			(at 190.5 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 190.5 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 190.5 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f63e89e9-d809-46fd-8ff9-cc20d66fed76")
+		)
+		(pin "3"
+			(uuid "bce83436-5cc2-4fb0-8a9c-e7fca05e2a76")
+		)
+		(pin "1"
+			(uuid "7206a145-d08b-477b-82ae-6a2517a20ca8")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 208.28 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d2eddb9c-93ae-4d61-ba26-18bcfc56f872")
+		(property "Reference" "SW21"
+			(at 208.28 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 208.28 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 208.28 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 208.28 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "428ac16b-f5d6-42d7-997f-bf4d8ea33860")
+		)
+		(pin "3"
+			(uuid "32ca72d3-9942-4e5e-bc19-14c1e4512fe8")
+		)
+		(pin "1"
+			(uuid "dc62688b-5233-45c2-98af-9b6d27d68102")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 90.17 110.49 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e5966a37-de5a-4b2f-befd-720449b4f51c")
+		(property "Reference" "SW45"
+			(at 90.17 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 90.17 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 90.17 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 90.17 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "f1d8dddd-8b51-4a72-b491-08a0a8aab206")
+		)
+		(pin "3"
+			(uuid "88793fc9-7909-458c-9fa3-50be9aa75e77")
+		)
+		(pin "1"
+			(uuid "90d48f05-0cc9-4741-90e7-6c2c5e31f471")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 29.21 25.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ea067349-1d05-42d1-89c3-20409fb2fd3c")
+		(property "Reference" "SW1"
+			(at 29.21 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 29.21 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 29.21 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 29.21 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "263e85f2-b28d-413e-912d-8abb387eb8f0")
+		)
+		(pin "3"
+			(uuid "b753fcbf-42a3-494b-81e9-237d8a0a5504")
+		)
+		(pin "1"
+			(uuid "bf072aba-d02b-45a8-bf83-cf8edeecde8e")
+		)
+		(instances
+			(project ""
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 118.11 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ec8892e7-ecb2-48d9-b387-9bf18ca1dfeb")
+		(property "Reference" "SW17"
+			(at 118.11 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 118.11 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 118.11 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 118.11 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0e52b8a6-9920-4bfe-b822-4cb6fa0eba5c")
+		)
+		(pin "3"
+			(uuid "15db6b4a-0700-43be-a0a1-ff949bb9a077")
+		)
+		(pin "1"
+			(uuid "b32b1fa5-41ec-4850-a713-5e5fc71d5259")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 46.99 110.49 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "edb6d0a9-2bd5-4ce5-9ee9-184ee8cc493a")
+		(property "Reference" "SW44"
+			(at 46.99 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 46.99 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 46.99 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 46.99 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 46.99 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ad65c538-54f4-4a15-b262-241c1115bd33")
+		)
+		(pin "3"
+			(uuid "b25c0f2d-0bd8-4988-94d4-7a385c52caa8")
+		)
+		(pin "1"
+			(uuid "19787d95-b379-4953-b399-d59497df5d7c")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 29.21 55.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "edd8e1c2-1d4c-4e61-a9f4-a9c8d6684f97")
+		(property "Reference" "SW24"
+			(at 29.21 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 29.21 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 29.21 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 29.21 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "58981133-33e6-487e-a5c1-1dea9841a1e6")
+		)
+		(pin "3"
+			(uuid "baab4549-46c6-40db-998c-285a3965efb2")
+		)
+		(pin "1"
+			(uuid "160cf119-1e30-4ff1-80bb-0c839b1d9729")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 243.84 40.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f50c1d7e-298c-4e2c-aa39-9f8bcce98866")
+		(property "Reference" "SW12"
+			(at 243.84 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 243.84 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 243.84 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 243.84 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "25c4f757-f12c-4827-a697-dd49a55d52a0")
+		)
+		(pin "3"
+			(uuid "146d3036-d89e-4dea-b65c-b556e1105a0c")
+		)
+		(pin "1"
+			(uuid "9772a068-126d-42a9-91c7-0ad529356fe4")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 82.55 55.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fa8a3fb0-fb71-4d0e-b188-294c1bddc89b")
+		(property "Reference" "SW27"
+			(at 82.55 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 82.55 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 82.55 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.55 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 82.55 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c8a7063b-7e91-45e1-8e83-9151ac323fa1")
+		)
+		(pin "3"
+			(uuid "7255bd5b-c833-4258-9515-09b26af6d8ff")
+		)
+		(pin "1"
+			(uuid "c3bfe66b-c9bc-4085-8a65-a5c1ef57a142")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FriedSoul_symbols:EC_SW")
+		(at 208.28 71.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fe946a6b-45d6-418a-b121-022b02b6f693")
+		(property "Reference" "SW41"
+			(at 208.28 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EC_SW"
+			(at 208.28 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "FriedSoul_switches:ecs_pad_1U_hybrid_hotswap_V3"
+			(at 208.28 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 208.28 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d7a6713c-3a28-4ecd-b82c-97395631a8b1")
+		)
+		(pin "3"
+			(uuid "c77682f8-77c7-4c4a-8f1a-844cb922a7cf")
+		)
+		(pin "1"
+			(uuid "c58d641a-0bdf-47e0-b931-e064fc734011")
+		)
+		(instances
+			(project "Romashka EC"
+				(path "/79df9245-28fa-4214-80a4-79a28288065b/4d5da8bb-a597-4b67-b34e-9606200006b8"
+					(reference "SW41")
+					(unit 1)
+				)
+			)
+		)
+	)
+)
